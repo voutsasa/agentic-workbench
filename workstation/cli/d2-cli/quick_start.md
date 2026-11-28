@@ -2,7 +2,7 @@
 tool: d2-cli
 updated: 2026-08-01
 author: Achilleas Voutsas
-version: 0.8.0
+version: 0.9.0
 ---
 
 # d2-cli — quick start

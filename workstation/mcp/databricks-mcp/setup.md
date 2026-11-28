@@ -6,7 +6,7 @@ version_observed: n/a (hosted, no local version)
 verified: 2026-09-29
 pinned: false
 author: Achilleas Voutsas
-version: 0.8.0
+version: 0.9.0
 ---
 
 # databricks-mcp — setup

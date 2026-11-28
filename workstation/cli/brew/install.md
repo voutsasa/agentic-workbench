@@ -4,7 +4,7 @@ command: brew
 product: Homebrew
 verified: 2026-10-09
 author: Achilleas Voutsas
-version: 0.8.0
+version: 0.9.0
 ---
 
 # brew — install

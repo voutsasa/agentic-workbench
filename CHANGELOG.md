@@ -3,6 +3,17 @@
 All notable changes to this project are documented here. Versions follow
 [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html); the policy is in VERSIONING.md.
 
+## [0.9.0] - 2026-11-28
+
+### Added
+
+- **skills:** Add the ste-vocab skill (c8042c6)
+
+### Documentation
+
+- **guidance:** Keep the STE glossary free of dictionary text (a79707d)
+- **harness:** Make AGENTS.md pass the STE vocabulary check (441c021)
+
 ## [0.8.0] - 2026-11-28
 
 ### Added

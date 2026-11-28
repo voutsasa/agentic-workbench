@@ -2,7 +2,7 @@
 tool: sem-cli
 updated: 2026-08-24
 author: Achilleas Voutsas
-version: 0.8.0
+version: 0.9.0
 ---
 
 # sem-cli — quick start
