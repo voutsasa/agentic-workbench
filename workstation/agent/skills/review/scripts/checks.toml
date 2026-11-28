@@ -42,6 +42,7 @@ prefixes = [
   "skills/get-workstation-status/",
   "skills/ingest-source/",
   "skills/setup-agents/",
+  "skills/ste-vocab/",
 ]
 # Allowed not to exist. The ingested reference.md files are gitignored by
 # design and absent on a fresh clone, so requiring them would fail the gate on

@@ -34,7 +34,7 @@ python workstation/scripts/status.py
 route for working *in* this repo, the plugin for just picking up its global skills elsewhere.
 
 **Full route — everything this repo gives an assistant**: this repo's own skills
-(`get-workstation-status`, `ingest-source`, `setup-agents`), the shared instructions, and the global
+(`get-workstation-status`, `ingest-source`, `setup-agents`, `ste-vocab`), the shared instructions, and the global
 skills, all linked per clone:
 
 | You use | Run | It puts in place |
@@ -145,6 +145,7 @@ Repo skills serve this workbench; global skills work in any repo. The authoritat
 |---|---|---|
 | [`get-workstation-status`](skills/get-workstation-status/SKILL.md) | repo | Checks machine-specific prerequisites and workstation tools, reports versions, and gives recorded corrective actions. |
 | [`setup-agents`](skills/setup-agents/SKILL.md) | repo | Assesses the workstation toolchain and sets up an engineer's AI coding assistants, confirming each choice, then applying shared instructions and skills or handing over commands. |
+| [`ste-vocab`](skills/ste-vocab/SKILL.md) | repo | Checks the word choice of agent instructions against ASD-STE100 Issue 9 and the workbench STE glossary, with word lists made from your own licensed copy. |
 | [`ingest-source`](skills/ingest-source/SKILL.md) | repo | Adds a registered source to the knowledge base, filed under a predictable name and recorded in the catalogue for traceability. |
 | [`fetch-to-markdown`](workstation/agent/skills/fetch-to-markdown/SKILL.md) | global | Converts web pages, PDFs or Office documents to clean markdown, routing each to the right tool and quality-checking the result. |
 | [`verify-docs`](workstation/agent/skills/verify-docs/SKILL.md) | global | Audits documentation for stale claims by running a command that proves or refutes each, reporting them in an evidence table. |
@@ -180,6 +181,7 @@ skills/                   	this repo's own skills — what the workbench does.
   get-workstation-status/ 	checks machine prerequisites and workstation tools.
   ingest-source/          	turns one register entry into a corpus file.   
   setup-agents/           	detects the machine's AI assistants and links the config for them.   
+  ste-vocab/              	checks STE word choice against the dictionary and the glossary.   
 
 workstation/              	this machine's setup — serves the repo, never a deliverable.   
   README.md               	what each subfolder below is for.   

@@ -23,6 +23,17 @@ names its kind of evidence. Item numbers are never reused.
 
 ## Open
 
+### 70. `ste-vocab` has not run on Windows
+
+Type `verify` · Quality Portability · Impact L · Priority L · Complexity S
+
+Opened 2026-11-28 with the skill. `extract` and `check` ran only on macOS, with Poppler from
+Homebrew. The `pdftotext` layout on Windows (Scoop Poppler) can differ, and the parser depends on it.
+
+**Closes when:** `command`: on a Windows machine, `python skills\ste-vocab\scripts\ste_vocab.py extract
+docs\licensed-sources\ASD-STE100_ISSUE9.pdf` prints `801 approved, 496 forms, 1247 rejected`, the same
+counts as on macOS on 2026-11-28.
+
 ### 62. `check-links` has not run on Windows
 
 Type `verify` · Quality Portability · Impact L · Priority L · Complexity S
