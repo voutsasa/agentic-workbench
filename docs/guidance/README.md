@@ -52,5 +52,5 @@ So the bar has a fourth clause in practice: **a note that tells you what to do w
 | File | Kind | What it gives you |
 |---|---|---|
 | [`DEVELOPMENT-PLAN.md`](DEVELOPMENT-PLAN.md) | Corpus-derived | Phased curriculum on agentic AI coding, Skills, MCP and SDD, each phase ending in an artefact; ✓/➕ markers make it a prioritised ingestion backlog. |
-| [`STE-GLOSSARY.md`](STE-GLOSSARY.md) | Corpus-derived | The technical verbs and technical nouns that STE Rules 1.5 and 1.12 permit in this workbench, the spelling directive for Rule 1.14, and alternatives for unapproved verbs. |
+| [`STE-GLOSSARY.md`](STE-GLOSSARY.md) | Corpus-derived | The technical verbs and technical nouns that STE Rules 1.5 and 1.12 let you use in this workbench, the modifiers that Rule 1.6 lets you use in technical nouns, the spelling directive for Rule 1.14, and alternatives for unapproved verbs. |
 | [`Using ADT-SE100.md`](Using%20ADT-SE100.md) | Corpus-derived | Harness architecture and open-source implementation options for ASD-STE100 (Simplified Technical English); tool recommendations, core libraries, and reference documentation. |

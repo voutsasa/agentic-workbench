@@ -24,7 +24,7 @@ To add a word, add one row to the applicable table. Give the STE category and th
 
 ## Spelling directive (Rule 1.14)
 
-Rule 1.14 permits a spelling other than American English when an official directive tells you to use it. **This glossary is that directive: use British English spelling** in this workbench. Examples: artefact, analyse, behaviour, catalogue, licence (noun), organise.
+Rule 1.14 lets you use a spelling other than American English when an official directive tells you to use it. **This glossary is that directive: use British English spelling** in this workbench. Examples: artefact, analyse, behaviour, catalogue, licence (noun), organise.
 
 ## Technical verbs (Rule 1.12)
 
@@ -43,7 +43,6 @@ All verbs here are in STE category 2, *Computer processes and applications*. A v
 | **install** | 2c system operations | Put a tool or a package on a machine. Only the user installs (see `AGENTS.md`). |
 | **upgrade** | 2c system operations | Install a later version of a tool. |
 | **update** | 2c system operations | Change a file or a value to its current state. |
-| **download** | 2c system operations | Copy a file from a remote server to the machine. |
 | **load** | 2c system operations | Put a file or a skill into the context of an agent. |
 | **process** | 2c system operations | Do the operations of a script or a pipeline on data. |
 | **debug** | 2c system operations | Find and correct a defect in code. |
@@ -54,7 +53,7 @@ All verbs here are in STE category 2, *Computer processes and applications*. A v
 | generate | 2c system operations | Make a file or a table with a script. |
 | test | 2c system operations | Run tests on code. |
 | track | 2c system operations | Keep a file under git version control. |
-| fetch | 2c system operations | Download a web page or a file to convert it. Use *fetch*, not *get*. |
+| fetch | 2c system operations | Copy a web page or a file from a remote server, to convert it. Use *fetch*, not *get*. |
 | convert | 2c system operations | Change a document from one format to a different format, for example PDF to markdown. |
 | ingest | 2c system operations | Fetch and convert a source into the corpus. |
 | parse | 2c system operations | Read structured text, such as JSON or markdown, into data. |
@@ -105,6 +104,26 @@ Each row gives the one term to use for the item (Rule 1.11). Do not use the term
 | corpus | 15 documentation | All ingested source files: `docs/landing-zone/` and each `reference.md`. | ingested content, landing zone (for the whole) |
 | invariant | 15 documentation | A rule in `AGENTS.md` that must always be true. | |
 | route | 15 documentation | A recorded sequence of commands that installs or sets up a tool. | |
+
+## Modifiers in technical nouns (Rule 1.6)
+
+Rule 1.6 lets you use a word that the dictionary does not approve when it is part of a technical noun. Use these modifiers only in the technical nouns that this table gives.
+
+| Modifier | Technical nouns |
+|---|---|
+| global | global skill, global instructions |
+| relative | relative link |
+| third-party | third-party content, third-party server |
+| machine-specific | machine-specific fact |
+| per-clone, per-layer, per-project | per-clone link, per-clone state, per-layer gap, per-project output |
+| top-level | top-level folder |
+| cross-cutting | cross-cutting group |
+| agent-enabled | agent-enabled work |
+| Copilot-only | Copilot-only clone |
+| authored | authored file, authored note (a file that a person writes, not a script) |
+| ingested | ingested file, ingested content |
+| generated | generated artefact |
+| default | by default (the setting that a tool uses when you give no option) |
 
 ## Words that STE does not approve, and their alternatives
 
