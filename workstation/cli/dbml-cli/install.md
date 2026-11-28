@@ -4,7 +4,7 @@ command: dbml2sql, sql2dbml, db2dbml
 product: DBML CLI
 verified: 2026-08-20
 author: Achilleas Voutsas
-version: 0.7.1
+version: 0.8.0
 ---
 
 # dbml-cli — install

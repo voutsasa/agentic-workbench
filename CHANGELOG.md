@@ -3,6 +3,17 @@
 All notable changes to this project are documented here. Versions follow
 [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html); the policy is in VERSIONING.md.
 
+## [0.8.0] - 2026-11-28
+
+### Added
+
+- **harness:** Add the STE glossary and rewrite AGENTS.md in STE (d855d40)
+- **harness:** Check AGENTS.md adjectives and adverbs against STE100 (dffb6dd)
+
+### Documentation
+
+- **register:** Name the converted STE100 Issue 9 markdown copy (2b624f5)
+
 ## [0.7.1] - 2026-11-28
 
 ### Fixed

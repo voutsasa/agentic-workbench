@@ -4,7 +4,7 @@ command: ug, ucode
 product: Unity Gateway (Databricks)
 verified: 2026-09-27
 author: Achilleas Voutsas
-version: 0.7.1
+version: 0.8.0
 ---
 
 # unity-gateway — install

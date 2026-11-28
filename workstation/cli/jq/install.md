@@ -4,7 +4,7 @@ command: jq
 product: jq
 verified: 2026-09-28
 author: Achilleas Voutsas
-version: 0.7.1
+version: 0.8.0
 ---
 
 # jq — install

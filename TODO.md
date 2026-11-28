@@ -3,7 +3,7 @@ role: Open work carried between sessions — committed new work and unproven exi
 updated: 2026-11-17
 verified: never
 author: Achilleas Voutsas
-version: 0.7.1
+version: 0.8.0
 ---
 
 # TODO

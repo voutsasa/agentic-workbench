@@ -4,7 +4,7 @@ command: d2
 product: D2 (Terrastruct)
 verified: 2026-08-20
 author: Achilleas Voutsas
-version: 0.7.1
+version: 0.8.0
 ---
 
 # d2-cli — install

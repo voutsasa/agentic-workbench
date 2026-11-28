@@ -3,7 +3,7 @@ role: Phased capability curriculum, doubling as a prioritised ingestion backlog
 updated: 2026-11-17
 verified: never
 author: Achilleas Voutsas
-version: 0.7.1
+version: 0.8.0
 ---
 
 # Development Plan — Agentic Engineering & SDD Capability

@@ -4,7 +4,7 @@ command: scoop
 product: Scoop
 verified: 2026-10-09
 author: Achilleas Voutsas
-version: 0.7.1
+version: 0.8.0
 ---
 
 # scoop — install

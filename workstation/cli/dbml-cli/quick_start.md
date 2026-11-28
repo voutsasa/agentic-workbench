@@ -2,7 +2,7 @@
 tool: dbml-cli
 updated: 2026-08-01
 author: Achilleas Voutsas
-version: 0.7.1
+version: 0.8.0
 ---
 
 # dbml-cli — quick start

@@ -4,7 +4,7 @@ command: mmdc
 product: Mermaid CLI
 verified: 2026-08-20
 author: Achilleas Voutsas
-version: 0.7.1
+version: 0.8.0
 ---
 
 # mermaid-cli — install
