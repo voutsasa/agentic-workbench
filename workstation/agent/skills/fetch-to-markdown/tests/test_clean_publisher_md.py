@@ -124,6 +124,17 @@ class MintlifyComponents(unittest.TestCase):
         self.assertNotIn("<Step", result)
         self.assertNotIn("<Steps>", result)
 
+    def test_card_group_wrapper_with_attributes_is_dropped(self):
+        # platform.claude.com's "Next steps" block, 2026-11-28.
+        result = convert(
+            '# T\n\n<CardGroup cols={2}>\n  <Card title="Prompting Claude Opus 5.5" '
+            'href="https://platform.claude.com/x">\n    Patterns.\n  </Card>\n'
+            "</CardGroup>\n"
+        )
+        self.assertNotIn("CardGroup", result)
+        self.assertIn("**Prompting Claude Opus 5.5**", result)
+        self.assertIn("Patterns.", result)
+
     def test_anchor_only_tags_go_but_their_line_stays(self):
         result = convert('# T\n\n<span id="bash" />For Bash patterns, this applies.\n')
         self.assertIn("For Bash patterns, this applies.", result)

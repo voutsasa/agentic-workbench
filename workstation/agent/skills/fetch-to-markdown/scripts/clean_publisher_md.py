@@ -43,7 +43,15 @@ from urllib.parse import urljoin
 CALLOUTS = ("Note", "Warning", "Tip", "Info", "Check", "Danger")
 
 # Layout-only components: they group their children and say nothing themselves.
-DROP_WRAPPERS = ("Tabs", "Steps", "Frame", "CodeGroup", "Columns", "AccordionGroup")
+DROP_WRAPPERS = (
+    "Tabs",
+    "Steps",
+    "Frame",
+    "CodeGroup",
+    "Columns",
+    "AccordionGroup",
+    "CardGroup",
+)
 
 # Components whose `title` is the only content they carry.
 TITLED = ("Tab", "Step", "Card", "Accordion")
