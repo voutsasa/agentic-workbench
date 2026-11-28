@@ -23,19 +23,6 @@ names its kind of evidence. Item numbers are never reused.
 
 ## Open
 
-### 68. Some function words are not in the converted STE100 dictionary
-
-Type `verify` · Quality Functional suitability · Impact L · Priority L · Complexity S
-
-Opened 2026-11-28. The adjective and adverb pass on `AGENTS.md` found no entry for *what*, *why*,
-*nothing*, *anything*, *everything*, *own* or *fewer* in `docs/licensed-sources/ASD-STE100_ISSUE9.md`
-or in the `pdftotext` copy of the PDF. Words before and after them (for example *WHO (pron)*,
-*WITH (prep)*) are present. It is unknown if Issue 9 omits them or if the PDF text layer lost them.
-`AGENTS.md` does not use them for now.
-
-**Closes when:** `observation`: the printed dictionary pages for *W* and *N* in
-`docs/licensed-sources/ASD-STE100_ISSUE9.pdf` show whether these entries exist, recorded in this item.
-
 ### 62. `check-links` has not run on Windows
 
 Type `verify` · Quality Portability · Impact L · Priority L · Complexity S

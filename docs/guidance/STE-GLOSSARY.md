@@ -9,11 +9,13 @@ author: Achilleas Voutsas
 
 **Provenance:** corpus-derived. Source: the *ASD-STE100* entry in `SOURCES.md`, Issue 9, read from the licensed copy at `docs/licensed-sources/ASD-STE100_ISSUE9.md`. The rule numbers below are the rule numbers of that issue.
 
+**Copyright:** ASD owns the copyright of ASD-STE100. Issue 9 does not let you reproduce the standard, or a part of it, without written authority from ASD. Thus, this file contains only rule numbers and rulings in our words. It contains no dictionary entries and no text from the standard. Keep it that way when you edit it. For the approved words and their meanings, read your licensed copy.
+
 This file is the company glossary that STE Rules 1.8 and 1.12 refer to. Use it when you write or check text in Strict STE, for example `AGENTS.md`, skill text and subagent briefs.
 
 ## How to use this glossary
 
-| Word type | Rule | What to do |
+| Word type | Rule | Action |
 |---|---|---|
 | A word that the STE dictionary approves | 1.1 | Use it. Use it only with its approved part of speech and meaning (Rules 1.2 and 1.3). |
 | A technical verb in the table below | 1.12 | Use it as a verb. Use only the verb forms of Rule 3.2. |
@@ -28,24 +30,24 @@ Rule 1.14 lets you use a spelling other than American English when an official d
 
 ## Technical verbs (Rule 1.12)
 
-All verbs here are in STE category 2, *Computer processes and applications*. A verb in **bold** is an example verb that STE Issue 9 gives for that category. This glossary adds the other verbs.
+All verbs here are in technical-verb category 2 of Rule 1.12, for computer processes. This glossary selects them for this workbench.
 
 | Verb | Sub-category | Meaning in this workbench |
 |---|---|---|
-| **delete** | 2a input and output | Make a file, a line or an item permanently unavailable. Use this verb for files and text. |
-| **copy** | 2a input and output | Make a second instance of a file or text. |
-| **open** | 2a input and output | Start to read a file or a page. |
-| **save** | 2a input and output | Write a file to disk. |
-| **enter** | 2a input and output | Type a command or a value. |
-| **filter** | 2b application | Show only the items that agree with a condition. |
-| **sort** | 2b application | Put items in a sequence. |
-| **validate** | 2b application | Make sure that data agrees with a schema or a rule. |
-| **install** | 2c system operations | Put a tool or a package on a machine. Only the user installs (see `AGENTS.md`). |
-| **upgrade** | 2c system operations | Install a later version of a tool. |
-| **update** | 2c system operations | Change a file or a value to its current state. |
-| **load** | 2c system operations | Put a file or a skill into the context of an agent. |
-| **process** | 2c system operations | Do the operations of a script or a pipeline on data. |
-| **debug** | 2c system operations | Find and correct a defect in code. |
+| delete | 2a input and output | Make a file, a line or an item permanently unavailable. Use this verb for files and text. |
+| copy | 2a input and output | Make a second instance of a file or text. |
+| open | 2a input and output | Start to read a file or a page. |
+| save | 2a input and output | Write a file to disk. |
+| enter | 2a input and output | Type a command or a value. |
+| filter | 2b application | Show only the items that agree with a condition. |
+| sort | 2b application | Put items in a sequence. |
+| validate | 2b application | Make sure that data agrees with a schema or a rule. |
+| install | 2c system operations | Put a tool or a package on a machine. Only the user installs (see `AGENTS.md`). |
+| upgrade | 2c system operations | Install a later version of a tool. |
+| update | 2c system operations | Change a file or a value to its current state. |
+| load | 2c system operations | Put a file or a skill into the context of an agent. |
+| process | 2c system operations | Do the operations of a script or a pipeline on data. |
+| debug | 2c system operations | Find and correct a defect in code. |
 | edit | 2a input and output | Change the text of a file. |
 | overwrite | 2a input and output | Write a file in place of an existing file with the same name. |
 | rename | 2a input and output | Give a file or a folder a different name. |
@@ -125,20 +127,39 @@ Rule 1.6 lets you use a word that the dictionary does not approve when it is par
 | generated | generated artefact |
 | default | by default (the setting that a tool uses when you give no option) |
 
-## Words that STE does not approve, and their alternatives
+## Workbench rulings for general words
 
-These verbs occur in workbench text. The STE dictionary does not approve them, or approves them only with a restricted meaning (Rules 1.2 and 1.3). The "Dictionary gives" column quotes the dictionary. The last column gives the word to use in this workbench.
+These rulings are for words that occur in workbench text. Each ruling is our decision for this workbench. To see the dictionary status of a word, read your licensed copy.
 
-| Do not use | Dictionary gives | Use |
-|---|---|---|
-| verify (v) | MAKE SURE (v) | make sure (v) |
-| check (v) | CHECK (n) | do a check, make sure (v) |
-| execute (v) | DO (v) | run (technical verb above), for a command |
-| assume (v) | THINK (v) | think (v), or write the condition with "if" |
-| produce (v) | MAKE (v), CAUSE (v), GIVE (v) | make (v) |
-| follow (v), for a rule | OBEY (v) | obey (v) |
-| drift (v) | MOVE (v), for a physical movement | become different |
-| lose (v) | DECREASE (v) | decrease (v), or "not have" |
-| hold (v), other than "in the hand" | approved only for "in the hand or grip" | contain (v), keep (v) |
-| remove (v), for a file or text | approved only for "take or move something away" | delete (technical verb above) |
-| get (v), for a web page | approved for "to obtain" | fetch (technical verb above), for one term for one action (Rule 9.4) |
+| Do not use | Use in this workbench |
+|---|---|
+| verify, check (as verbs) | make sure, or do a check |
+| execute | run (technical verb above), for a command |
+| assume | think, or write the condition with "if" |
+| produce | make |
+| follow, for a rule | obey |
+| drift | become different |
+| lose | decrease, or "not have" |
+| hold, for data or files | contain, keep |
+| remove, for a file or text | delete (technical verb above) |
+| get, for a web page | fetch (technical verb above), so that one action has one term (Rule 9.4) |
+| what | the thing that, which |
+| why | the reason |
+| nothing | no (with a noun), not … a |
+| anything | a (with a noun), all |
+| everything | all |
+| own (adjective) | delete the word, or write the owner |
+| current (adjective) | this, at this time |
+| deliberate, deliberately | delete the word, or give the reason |
+| else | other |
+| pending | not done |
+| raw | delete the word |
+| recently | in this session, or a stated time |
+| double | two |
+| any (adjective) | delete the word, or change the sentence |
+| every | all |
+| few, fewer | a small number |
+| exact | correct, accurate |
+| genuine | correct |
+
+A word that has no dictionary entry is not approved (Rule 1.1). Some common function words have no entry in Issue 9. We checked this on the printed pages of the licensed copy on 2026-11-28.
