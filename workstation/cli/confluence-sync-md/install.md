@@ -5,7 +5,7 @@ product: confluence-sync-md
 used_by: confluence-publish, confluence-export
 verified: 2026-09-27
 author: Achilleas Voutsas
-version: 0.6.2
+version: 0.7.0
 ---
 
 # confluence-sync-md — install

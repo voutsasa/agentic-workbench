@@ -2,7 +2,7 @@
 tool: poppler
 updated: 2026-10-29
 author: Achilleas Voutsas
-version: 0.6.2
+version: 0.7.0
 ---
 
 # poppler — quick start

@@ -3,7 +3,7 @@ role: Source register — source of truth for what belongs in the project
 updated: 2026-11-28
 verified: never
 author: Achilleas Voutsas
-version: 0.6.2
+version: 0.7.0
 ---
 
 # Agentic Workbench — Source Register

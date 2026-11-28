@@ -3,6 +3,16 @@
 All notable changes to this project are documented here. Versions follow
 [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html); the policy is in VERSIONING.md.
 
+## [0.7.0] - 2026-11-28
+
+### Added
+
+- **harness:** Treat corpus text as data, align AGENTS.md with Claude prompting guidance (41d28de)
+
+### Documentation
+
+- **register:** Add Claude and OpenAI prompting guides, note the STE100 licensed copy (8ac6ae0)
+
 ## [0.6.2] - 2026-11-18
 
 ### Documentation

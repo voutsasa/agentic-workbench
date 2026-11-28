@@ -3,7 +3,7 @@ role: One-sentence capability summary per source, mirroring SOURCES.md
 updated: 2026-11-28
 verified: never
 author: Achilleas Voutsas
-version: 0.6.2
+version: 0.7.0
 ---
 
 # Source Catalogue
