@@ -2,7 +2,7 @@
 tool: psql
 updated: 2026-10-20
 author: Achilleas Voutsas
-version: 0.7.0
+version: 0.7.1
 ---
 
 # psql — quick start

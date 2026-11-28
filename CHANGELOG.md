@@ -3,6 +3,12 @@
 All notable changes to this project are documented here. Versions follow
 [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html); the policy is in VERSIONING.md.
 
+## [0.7.1] - 2026-11-28
+
+### Fixed
+
+- **skills:** Drop Mintlify CardGroup wrapper in clean_publisher_md (2c27e64)
+
 ## [0.7.0] - 2026-11-28
 
 ### Added
