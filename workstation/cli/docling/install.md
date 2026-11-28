@@ -5,7 +5,7 @@ product: Docling
 used_by: fetch-to-markdown
 verified: 2026-09-27
 author: Achilleas Voutsas
-version: 0.9.0
+version: 0.9.1
 ---
 
 # docling — install

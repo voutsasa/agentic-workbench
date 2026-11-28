@@ -3,6 +3,12 @@
 All notable changes to this project are documented here. Versions follow
 [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html); the policy is in VERSIONING.md.
 
+## [0.9.1] - 2026-11-28
+
+### Documentation
+
+- **harness:** Make AGENT-INSTRUCTIONS.md conform to the structural STE rules (1c30bd9)
+
 ## [0.9.0] - 2026-11-28
 
 ### Added

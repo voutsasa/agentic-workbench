@@ -2,7 +2,7 @@
 tool: typst
 updated: 2026-09-18
 author: Achilleas Voutsas
-version: 0.9.0
+version: 0.9.1
 ---
 
 # typst — quick start

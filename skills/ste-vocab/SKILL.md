@@ -2,7 +2,7 @@
 name: ste-vocab
 description: Check the word choice of a markdown file against ASD-STE100 Issue 9 and the workbench STE glossary. Reports words that the dictionary rejects, words that have no dictionary entry, and words with an ambiguous part of speech. Use when asked to check STE vocabulary or dictionary compliance of AGENTS.md, a skill or a brief. Not for sentence structure — that is the ste-lint.py linter of the asd-ste100 plugin.
 author: Achilleas Voutsas
-version: 0.9.0
+version: 0.9.1
 ---
 
 # Check STE vocabulary
