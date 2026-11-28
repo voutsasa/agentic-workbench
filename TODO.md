@@ -23,6 +23,29 @@ names its kind of evidence. Item numbers are never reused.
 
 ## Open
 
+### 72. The Windows clone does not have the v0.9.1 links
+
+Type `ops` · Quality Portability · Impact M · Priority M · Complexity S
+
+Opened 2026-11-28. v0.9.1 changed `workstation/agent/AGENT-INSTRUCTIONS.md`. On Windows the links can
+be generated copies, so Claude Code and Copilot there load the old text until the user runs `--apply`
+again.
+
+**Closes when:** `command`: on the Windows clone, after `git pull`, `python
+workstation\scripts\link_config.py --agent claude --agent copilot --apply` exits 0, and `python
+workstation\scripts\link_config.py --agent claude --agent copilot` prints `**N of N linked.**` with
+the same number two times.
+
+### 71. `emaea` does not have the releases v0.7.0 to v0.9.1
+
+Type `ops` · Quality Compatibility · Impact M · Priority M · Complexity S
+
+Opened 2026-11-28. A push to the Azure DevOps remote `emaea` needs a browser sign-in, so the agent
+pushed only to `avoutsas67` and `emagh`. `emaea` stops at v0.6.2.
+
+**Closes when:** `command`: after `git push --follow-tags emaea main`, `git ls-remote emaea
+refs/heads/main 'refs/tags/v0.9.1^{}'` shows the same commit as `git ls-remote emagh refs/heads/main`.
+
 ### 70. `ste-vocab` has not run on Windows
 
 Type `verify` · Quality Portability · Impact L · Priority L · Complexity S
