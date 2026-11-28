@@ -275,7 +275,7 @@ Governs how the agent works, not how the system is built. Feeds the agent workin
 * [Langfuse Claude Code Observability Plugin](https://github.com/langfuse/Claude-Observability-Plugin)
 * [Langfuse GitHub Copilot integration](https://langfuse.com/integrations/developer-tools/github-copilot)
 * [Langfuse Kiro integration](https://langfuse.com/integrations/developer-tools/kiro)
-* [ASD-STE100](https://www.asd-ste100.org/) — Licensed copy of Issue 9: `docs/licensed-sources/ASD-STE100_ISSUE9.pdf` (gitignored, per clone).
+* [ASD-STE100](https://www.asd-ste100.org/) — Licensed copy of Issue 9: `docs/licensed-sources/ASD-STE100_ISSUE9.pdf`, converted by docling to `docs/licensed-sources/ASD-STE100_ISSUE9.md` (both gitignored, per clone).
 * [ASD-STE100 skill](https://github.com/danyuchn/asd-ste100-skill)
 
 #### Background and legacy material
