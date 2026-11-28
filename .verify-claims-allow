@@ -13,6 +13,11 @@
 # They are rebuilt from SOURCES.md only when requested.
 docs/landing-zone/
 docs/landing-zone/**
+
+# Licensed personal copies are gitignored (.gitignore: docs/licensed-sources/)
+# and placed by hand per clone, so a fresh clone has none. SOURCES.md names the
+# ASD-STE100 Issue 9 PDF there as a local copy, not as a register entry.
+docs/licensed-sources/**
 workstation/cli/*/reference.md
 workstation/mcp/*/reference.md
 

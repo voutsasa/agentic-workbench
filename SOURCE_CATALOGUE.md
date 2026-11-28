@@ -1,6 +1,6 @@
 ---
 role: One-sentence capability summary per source, mirroring SOURCES.md
-updated: 2026-11-01
+updated: 2026-11-28
 verified: never
 author: Achilleas Voutsas
 version: 0.6.2
@@ -202,6 +202,8 @@ See [`SOURCES.md`](SOURCES.md) for the full layer definitions, register conventi
 * [Adding agent skills for GitHub Copilot CLI](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-skills) — How Copilot CLI discovers and loads `SKILL.md` folders, and where they must live.
 * [About customizing GitHub Copilot responses](https://docs.github.com/en/copilot/concepts/prompting/response-customization) — How Copilot loads AGENTS.md and custom instructions across its CLI, IDE and web surfaces.
 * [Best practices for Claude Code](https://code.claude.com/docs/en/best-practices) — Anthropic's guide to working effectively with Claude Code: instruction files, workflows, tooling and context discipline.
+* [Claude prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) — Anthropic's prompting techniques for current Claude models: clarity, examples, structure, tool use and agentic work.
+* [OpenAI prompt engineering](https://developers.openai.com/api/docs/guides/prompt-engineering?api-mode=responses) — OpenAI's guide to prompting its models through the Responses API: instructions, roles, examples and context.
 * [Extend Claude with skills](https://code.claude.com/docs/en/skills) — How Claude Code discovers and loads skills, and where `SKILL.md` folders live.
 * [Claude Code plugins overview](https://code.claude.com/docs/en/plugins) — Packaging skills, agents, hooks and MCP servers as installable plugins, distributed through marketplaces.
 * [Extend Claude Code](https://code.claude.com/docs/en/features-overview) — When to use CLAUDE.md, skills, subagents, hooks, MCP or plugins, and how each loads into context.
