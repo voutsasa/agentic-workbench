@@ -23,6 +23,17 @@ names its kind of evidence. Item numbers are never reused.
 
 ## Open
 
+### 67. `AGENTS.md` adjectives and adverbs are not checked against the STE dictionary
+
+Type `verify` · Quality Usability · Impact L · Priority L · Complexity M
+
+Opened 2026-11-28 with `docs/guidance/STE-GLOSSARY.md`. The dictionary pass on `AGENTS.md` checked
+verbs and technical nouns only. `ste-lint.py` checks structure, not vocabulary, so no command checks
+adjectives and adverbs (for example *deliberate*, *genuine*, *silently*) against Issue 9.
+
+**Closes when:** `artefact`: a list of every adjective and adverb in `AGENTS.md`, each marked approved
+in `docs/licensed-sources/ASD-STE100_ISSUE9.md` or replaced, recorded in this item before its deletion.
+
 ### 62. `check-links` has not run on Windows
 
 Type `verify` · Quality Portability · Impact L · Priority L · Complexity S
