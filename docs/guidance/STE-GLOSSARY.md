@@ -106,6 +106,65 @@ Each row gives the one term to use for the item (Rule 1.11). Do not use the term
 | corpus | 15 documentation | All ingested source files: `docs/landing-zone/` and each `reference.md`. | ingested content, landing zone (for the whole) |
 | invariant | 15 documentation | A rule in `AGENTS.md` that must always be true. | |
 | route | 15 documentation | A recorded sequence of commands that installs or sets up a tool. | |
+| workbench | 19 computer science | This repository and its tools. The name of the repository is agentic-workbench. | |
+| agentic-workbench | 19 computer science | The name of this repository. | |
+| workstation | 19 computer science | The computer of an engineer, and the `workstation/` folder that describes it. | |
+| toolchain | 19 computer science | The set of CLI tools that the workbench uses. | |
+| user | 11 roles | The person who uses an agent. | |
+| engineer | 11 roles | A person who writes or operates software. | |
+| reader | 11 roles | A person or an agent that reads a document. | |
+| publisher | 11 roles | The organization that issues a package or a document. | |
+| Copilot | 19 computer science | GitHub Copilot, an assistant. | |
+| git | 19 computer science | The version control tool. | |
+| history | 19 computer science | The sequence of commits in a repository. | |
+| version | 19 computer science | The number that identifies a release of a tool or a package. | |
+| command | 19 computer science | A line that you type in a shell to start a program. | |
+| flag | 19 computer science | An option of a command, for example `--apply`. | option (for a command) |
+| path | 19 computer science | The location of a file or a folder. | |
+| directory | 19 computer science | A folder on disk. | |
+| disk | 19 computer science | The storage of a machine. | |
+| destination | 19 computer science | The path where a tool writes its output. | target |
+| package | 19 computer science | Software that a package manager installs. | |
+| dependency | 19 computer science | A package that a different package must have. | |
+| library | 19 computer science | A set of code that programs use, for example the Python standard library. | |
+| tuple | 19 computer science | A Python sequence that does not change. | |
+| script | 19 computer science | A file of code that you run as a command. | |
+| settings | 19 computer science | Only in "settings file": a file with the options of an assistant, for example `settings.json`. | |
+| line | 19 computer science | One row of text in a file. | |
+| field | 19 computer science | One key and its value, for example in frontmatter. | |
+| suite | 19 computer science | A set of tests in one folder. | |
+| validation | 19 computer science | The run of tests and checks on code. | |
+| registration | 19 computer science | The addition of an entry to the register. | |
+| ingestion | 19 computer science | The fetch and conversion of a source into the corpus. | |
+| conversion | 19 computer science | The change of a document to a different format. | |
+| technology | 19 computer science | A type of tool or platform, for example a database. | |
+| list | 19 computer science | A sequence of items, for example the skill list. Use it only as a noun. | |
+| project | 15 documentation | A repository that uses the workbench, and its work. | |
+| document | 15 documentation | A file that people read. | |
+| guide | 15 documentation | A document that tells how to do a task. Use it only as a noun. | |
+| section | 15 documentation | A part of a document under one heading. | |
+| table | 15 documentation | Rows and columns in a document. | |
+| index | 15 documentation | A file that lists the content of a folder. | |
+| text | 15 documentation | Written words in a file. | |
+| prose | 15 documentation | Text in sentences, not in a table or in code. | |
+| sentence | 15 documentation | A group of words that ends with a period. | |
+| word | 15 documentation | One unit of text. | |
+| noun, verb | 15 documentation | Parts of speech, as in STE. | |
+| spelling | 15 documentation | The letters of a word. | |
+| rule | 15 documentation | An instruction that you must obey. | |
+| role | 15 documentation | The function of a file or a folder. | |
+| policy | 15 documentation | A rule that is the same for all machines. | |
+| convention | 15 documentation | A rule for the format of the register. | |
+| definition | 15 documentation | The text that gives the meaning of a term. | |
+| provenance | 15 documentation | The origin of the content of a note. | |
+| marker | 15 documentation | A symbol in a document, for example ✓ or ➕. | |
+| claim | 15 documentation | A statement in a document that a command can prove. | |
+| architecture | 15 documentation | The structure of a system, and the layers that the register uses. | |
+| domain | 15 documentation | A field of business, as in the business domain layer. | |
+| model | 15 documentation | A structure of ideas, as in the layer model. | |
+| lifetime | 15 documentation | The time that a fact stays correct. | |
+| truth | 15 documentation | Only in "source of truth": the one file that other files must agree with. | |
+| practice | 15 documentation | Only in "agent working practice", the name of a register group. | |
 
 ## Modifiers in technical nouns (Rule 1.6)
 
@@ -126,6 +185,11 @@ Rule 1.6 lets you use a word that the dictionary does not approve when it is par
 | ingested | ingested file, ingested content |
 | generated | generated artefact |
 | default | by default (the setting that a tool uses when you give no option) |
+| gitignored | gitignored file (a file that `.gitignore` tells git to ignore) |
+| pre-push | pre-push hook, pre-push tests |
+| technical | technical noun, technical verb, technical architecture (STE and register terms) |
+| implementation | implementation architecture (the name of a register layer) |
+| business | business domain (the name of a register layer) |
 
 ## Workbench rulings for general words
 
@@ -144,13 +208,14 @@ These rulings are for words that occur in workbench text. Each ruling is our dec
 | remove, for a file or text | delete (technical verb above) |
 | get, for a web page | fetch (technical verb above), so that one action has one term (Rule 9.4) |
 | what | the thing that, which |
-| why | the reason |
+| why | because, or the cause |
+| reason (noun) | because, or the cause |
 | nothing | no (with a noun), not … a |
 | anything | a (with a noun), all |
 | everything | all |
 | own (adjective) | delete the word, or write the owner |
 | current (adjective) | this, at this time |
-| deliberate, deliberately | delete the word, or give the reason |
+| deliberate, deliberately | delete the word, or write "because" and the cause |
 | else | other |
 | pending | not done |
 | raw | delete the word |
