@@ -2,7 +2,7 @@
 tool: tesseract
 updated: 2026-08-01
 author: Achilleas Voutsas
-version: 0.9.1
+version: 0.9.2
 ---
 
 # tesseract — quick start

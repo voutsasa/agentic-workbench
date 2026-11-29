@@ -3,6 +3,13 @@
 All notable changes to this project are documented here. Versions follow
 [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html); the policy is in VERSIONING.md.
 
+## [0.9.2] - 2026-11-29
+
+### Documentation
+
+- **todo:** Record the emaea push and the Windows relink as ops items (087f481)
+- **sources:** Register the Google new-SDLC whitepaper and its co-author's post (0036ab8)
+
 ## [0.9.1] - 2026-11-28
 
 ### Documentation

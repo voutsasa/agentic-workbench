@@ -5,7 +5,7 @@ version_flag: -v
 product: Poppler
 verified: 2026-10-29
 author: Achilleas Voutsas
-version: 0.9.1
+version: 0.9.2
 ---
 
 # poppler — install

@@ -2,7 +2,7 @@
 tool: brew
 updated: 2026-10-09
 author: Achilleas Voutsas
-version: 0.9.1
+version: 0.9.2
 ---
 
 # brew — quick start

@@ -4,7 +4,7 @@ command: databricks
 product: Databricks CLI
 verified: 2026-09-27
 author: Achilleas Voutsas
-version: 0.9.1
+version: 0.9.2
 ---
 
 # databricks-cli — install
