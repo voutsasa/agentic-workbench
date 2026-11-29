@@ -100,6 +100,11 @@ The two **cross-cutting aspects** at the end sit outside the layer model deliber
 
 ### Software Development Lifecycle practices
 
+#### AI SDLC
+
+* [Google - The new SDLC with vibe coding](https://www.kaggle.com/whitepaper-the-new-sdlc-with-vibe-coding) — Local copy: `docs/licensed-sources/Google - The new SDLC with vibe coding/Day_1_v3.pdf`, converted by docling to `docs/licensed-sources/Google - The new SDLC with vibe coding/Day_1_v3.md` and symlinked from the landing zone (all gitignored, per clone).
+* [Addy Osmani - The New Software Lifecycle](https://addyosmani.com/blog/new-sdlc-vibe-coding/)
+
 #### Source code versioning
 
 * [Semantic Versioning](https://semver.org/)

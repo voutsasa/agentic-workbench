@@ -62,6 +62,11 @@ See [`SOURCES.md`](SOURCES.md) for the full layer definitions, register conventi
 
 ### Software Development Lifecycle practices
 
+#### AI SDLC
+
+* [Google - The new SDLC with vibe coding](https://www.kaggle.com/whitepaper-the-new-sdlc-with-vibe-coding) — Google whitepaper on moving from vibe coding to agentic engineering across each SDLC phase.
+* [Addy Osmani - The New Software Lifecycle](https://addyosmani.com/blog/new-sdlc-vibe-coding/) — Co-author's post on the whitepaper's key ideas: specification, verification and the harness around coding agents.
+
 #### Source code versioning
 
 * [Semantic Versioning](https://semver.org/) — Specification for MAJOR.MINOR.PATCH version numbers and the compatibility promise each increment signals.
